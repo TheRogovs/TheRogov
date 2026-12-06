@@ -849,6 +849,112 @@ summary:focus-visible {
   padding-block: 36px;
 }
 
+.prestige {
+  padding-top: 86px;
+  padding-bottom: 104px;
+}
+
+.prestige-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 82px);
+}
+
+.prestige-preview {
+  min-width: 0;
+  margin: 0;
+}
+
+.prestige-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.prestige-preview figcaption {
+  margin-top: 12px;
+  color: var(--quiet);
+  font-size: 13px;
+}
+
+.prestige-downloads h3 {
+  margin: 0;
+  font-size: clamp(24px, 2.5vw, 30px);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+
+.prestige-downloads > p:not(.prestige-note) {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.prestige-download-list {
+  display: grid;
+  gap: 9px;
+  margin-top: 22px;
+}
+
+.prestige-download-option {
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 9px 10px 9px 15px;
+  background: var(--surface);
+}
+
+.prestige-version-copy {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.prestige-version-copy strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.prestige-version-copy span {
+  color: var(--quiet);
+  font-size: 13px;
+}
+
+.prestige-download-option a {
+  min-height: 36px;
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 13px;
+  background: var(--white);
+  color: var(--ground);
+  font-size: 13px;
+  font-weight: 650;
+  transition: background 140ms ease, transform 140ms ease;
+}
+
+.prestige-download-option a:hover {
+  background: #dedede;
+}
+
+.prestige-download-option a:active {
+  transform: translateY(1px);
+}
+
+.prestige-note {
+  margin: 18px 0 0;
+  color: var(--quiet);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
 .download-section h2 {
   font-size: clamp(28px, 3vw, 38px);
 }
@@ -931,6 +1037,11 @@ summary:focus-visible {
   .setup,
   .faq {
     gap: 50px;
+  }
+
+  .prestige-showcase {
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 0.9fr);
+    gap: 30px;
   }
 }
 
@@ -1067,6 +1178,24 @@ summary:focus-visible {
   .features {
     padding-top: 66px;
     padding-bottom: 70px;
+  }
+
+  .prestige {
+    padding-top: 62px;
+    padding-bottom: 68px;
+  }
+
+  .prestige-showcase {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+  }
+
+  .prestige-downloads h3 {
+    font-size: 27px;
+  }
+
+  .prestige-download-option {
+    min-height: 56px;
   }
 
   .section-heading {
