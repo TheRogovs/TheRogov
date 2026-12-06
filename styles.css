@@ -926,26 +926,8 @@ summary:focus-visible {
   font-size: 13px;
 }
 
-.prestige-download-option a {
-  min-height: 36px;
-  display: inline-flex;
+.prestige-download-option .prestige-download-button {
   flex: 0 0 auto;
-  align-items: center;
-  justify-content: center;
-  padding-inline: 13px;
-  background: var(--white);
-  color: var(--ground);
-  font-size: 13px;
-  font-weight: 650;
-  transition: background 140ms ease, transform 140ms ease;
-}
-
-.prestige-download-option a:hover {
-  background: #dedede;
-}
-
-.prestige-download-option a:active {
-  transform: translateY(1px);
 }
 
 .prestige-note {
