@@ -43,3 +43,28 @@ for (const button of modeButtons) {
     profileState.lastChild.textContent = microsoft ? " In launcher" : " Ready";
   });
 }
+
+// Keep the site's launcher download and displayed version aligned with the 0.4.9 release.
+const previousVersion = "0.5.0";
+const currentVersion = "0.4.9";
+const installerName = "TheRogovs-Setup-0.4.9.exe";
+const releaseUrl = "https://github.com/TheRogovs/TheRogov/releases/download/v0.4.9/TheRogovs-Setup-0.4.9.exe";
+
+for (const element of document.querySelectorAll("a[href], [download]")) {
+  for (const attribute of ["href", "download"]) {
+    const value = element.getAttribute(attribute);
+    if (value?.includes(previousVersion)) {
+      element.setAttribute(attribute, value.replaceAll(previousVersion, currentVersion));
+    }
+  }
+  if (element instanceof HTMLAnchorElement && element.href.includes("/releases/download/v0.4.9/")) {
+    element.href = releaseUrl;
+    element.setAttribute("download", installerName);
+  }
+}
+
+const textWalker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+let textNode;
+while ((textNode = textWalker.nextNode())) {
+  textNode.nodeValue = textNode.nodeValue.replaceAll(previousVersion, currentVersion);
+}
