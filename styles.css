@@ -781,6 +781,103 @@ summary:focus-visible {
   font-size: 14px;
 }
 
+.server {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(320px, 1.1fr);
+  align-items: center;
+  gap: 32px clamp(32px, 8vw, 110px);
+  padding-block: 82px;
+  border-top: 1px solid var(--border);
+}
+
+.server-copy {
+  max-width: 500px;
+}
+
+.server-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.server-eyebrow i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #43b581;
+}
+
+.server-copy h2 {
+  margin: 14px 0 0;
+  font-size: clamp(32px, 4vw, 50px);
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.04;
+}
+
+.server-copy p {
+  max-width: 440px;
+  margin: 15px 0 0;
+  color: var(--muted);
+}
+
+.server-details {
+  display: grid;
+  gap: 1px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--border);
+}
+
+.server-detail {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 18px;
+  background: #090909;
+}
+
+.server-detail > span {
+  color: var(--quiet);
+  font-size: 13px;
+}
+
+.server-detail strong,
+.server-detail code {
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: right;
+}
+
+.update-note {
+  grid-column: 1 / -1;
+  padding: 19px 21px;
+  border-left: 2px solid #444;
+  background: #090909;
+}
+
+.update-note strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.update-note p {
+  max-width: 900px;
+  margin: 7px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
 .community {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 350px;
@@ -1081,6 +1178,10 @@ summary:focus-visible {
     gap: 50px;
   }
 
+  .server {
+    gap: 26px;
+  }
+
   .prestige-showcase {
     grid-template-columns: minmax(0, 1fr) minmax(280px, 0.9fr);
     gap: 30px;
@@ -1305,6 +1406,29 @@ summary:focus-visible {
     gap: 30px;
     padding-top: 62px;
     padding-bottom: 68px;
+  }
+
+  .server {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    padding-block: 62px 68px;
+  }
+
+  .server-copy h2 {
+    font-size: 34px;
+  }
+
+  .server-detail {
+    padding-inline: 14px;
+  }
+
+  .server-detail strong,
+  .server-detail code {
+    font-size: 13px;
+  }
+
+  .update-note {
+    padding: 16px;
   }
 
   .community {
